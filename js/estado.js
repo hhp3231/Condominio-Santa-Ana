@@ -1,0 +1,1 @@
+async function estadoCuenta(){const u=JSON.parse(localStorage.getItem('usuario'));const pagos=await(await fetch('data/pagos.json')).json();const p=pagos.find(x=>x.id==u.id);detalle.innerHTML=`Casa ${u.casa} - Estado: ${p.pagado?'AL DÍA':'MOROSO'} - Valor $${p.valor}`;}

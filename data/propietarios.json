@@ -1,0 +1,212 @@
+[
+  {
+    "id": "101",
+    "password": "pass1",
+    "nombre": "Propietario 1",
+    "casa": "A1",
+    "rol": "propietario"
+  },
+  {
+    "id": "102",
+    "password": "pass2",
+    "nombre": "Propietario 2",
+    "casa": "A2",
+    "rol": "propietario"
+  },
+  {
+    "id": "103",
+    "password": "pass3",
+    "nombre": "Propietario 3",
+    "casa": "A3",
+    "rol": "propietario"
+  },
+  {
+    "id": "104",
+    "password": "pass4",
+    "nombre": "Propietario 4",
+    "casa": "A4",
+    "rol": "propietario"
+  },
+  {
+    "id": "105",
+    "password": "pass5",
+    "nombre": "Propietario 5",
+    "casa": "A5",
+    "rol": "propietario"
+  },
+  {
+    "id": "106",
+    "password": "pass6",
+    "nombre": "Propietario 6",
+    "casa": "A6",
+    "rol": "propietario"
+  },
+  {
+    "id": "107",
+    "password": "pass7",
+    "nombre": "Propietario 7",
+    "casa": "A7",
+    "rol": "propietario"
+  },
+  {
+    "id": "108",
+    "password": "pass8",
+    "nombre": "Propietario 8",
+    "casa": "A8",
+    "rol": "propietario"
+  },
+  {
+    "id": "109",
+    "password": "pass9",
+    "nombre": "Propietario 9",
+    "casa": "A9",
+    "rol": "propietario"
+  },
+  {
+    "id": "110",
+    "password": "pass10",
+    "nombre": "Propietario 10",
+    "casa": "A10",
+    "rol": "propietario"
+  },
+  {
+    "id": "111",
+    "password": "pass11",
+    "nombre": "Propietario 11",
+    "casa": "A11",
+    "rol": "propietario"
+  },
+  {
+    "id": "112",
+    "password": "pass12",
+    "nombre": "Propietario 12",
+    "casa": "A12",
+    "rol": "propietario"
+  },
+  {
+    "id": "113",
+    "password": "pass13",
+    "nombre": "Propietario 13",
+    "casa": "A13",
+    "rol": "propietario"
+  },
+  {
+    "id": "114",
+    "password": "pass14",
+    "nombre": "Propietario 14",
+    "casa": "A14",
+    "rol": "propietario"
+  },
+  {
+    "id": "115",
+    "password": "pass15",
+    "nombre": "Propietario 15",
+    "casa": "A15",
+    "rol": "propietario"
+  },
+  {
+    "id": "116",
+    "password": "pass16",
+    "nombre": "Propietario 16",
+    "casa": "A16",
+    "rol": "propietario"
+  },
+  {
+    "id": "117",
+    "password": "pass17",
+    "nombre": "Propietario 17",
+    "casa": "A17",
+    "rol": "propietario"
+  },
+  {
+    "id": "118",
+    "password": "pass18",
+    "nombre": "Propietario 18",
+    "casa": "A18",
+    "rol": "propietario"
+  },
+  {
+    "id": "119",
+    "password": "pass19",
+    "nombre": "Propietario 19",
+    "casa": "A19",
+    "rol": "propietario"
+  },
+  {
+    "id": "120",
+    "password": "pass20",
+    "nombre": "Propietario 20",
+    "casa": "A20",
+    "rol": "propietario"
+  },
+  {
+    "id": "121",
+    "password": "pass21",
+    "nombre": "Propietario 21",
+    "casa": "A21",
+    "rol": "propietario"
+  },
+  {
+    "id": "122",
+    "password": "pass22",
+    "nombre": "Propietario 22",
+    "casa": "A22",
+    "rol": "propietario"
+  },
+  {
+    "id": "123",
+    "password": "pass23",
+    "nombre": "Propietario 23",
+    "casa": "A23",
+    "rol": "propietario"
+  },
+  {
+    "id": "124",
+    "password": "pass24",
+    "nombre": "Propietario 24",
+    "casa": "A24",
+    "rol": "propietario"
+  },
+  {
+    "id": "125",
+    "password": "pass25",
+    "nombre": "Propietario 25",
+    "casa": "A25",
+    "rol": "propietario"
+  },
+  {
+    "id": "126",
+    "password": "pass26",
+    "nombre": "Propietario 26",
+    "casa": "A26",
+    "rol": "propietario"
+  },
+  {
+    "id": "127",
+    "password": "pass27",
+    "nombre": "Propietario 27",
+    "casa": "A27",
+    "rol": "propietario"
+  },
+  {
+    "id": "128",
+    "password": "pass28",
+    "nombre": "Propietario 28",
+    "casa": "A28",
+    "rol": "propietario"
+  },
+  {
+    "id": "129",
+    "password": "pass29",
+    "nombre": "Propietario 29",
+    "casa": "A29",
+    "rol": "propietario"
+  },
+  {
+    "id": "130",
+    "password": "pass30",
+    "nombre": "Propietario 30",
+    "casa": "A30",
+    "rol": "propietario"
+  }
+]

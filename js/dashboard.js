@@ -1,0 +1,1 @@
+async function cargarDashboard(){const pagos=await(await fetch('data/pagos.json')).json();const pagados=pagos.filter(p=>p.pagado).length;const morosos=pagos.length-pagados;new Chart(document.getElementById('grafico'),{type:'bar',data:{labels:['Pagados','Morosos'],datasets:[{label:'Estado de Pagos',data:[pagados,morosos]}]}});}

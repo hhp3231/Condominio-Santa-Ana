@@ -1,0 +1,1 @@
+function user(){return JSON.parse(localStorage.getItem('usuario'));}

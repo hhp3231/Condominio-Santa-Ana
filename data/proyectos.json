@@ -1,0 +1,17 @@
+{
+  "avance_general": 68,
+  "proyectos": [
+    {
+      "nombre": "Portería",
+      "avance": 90
+    },
+    {
+      "nombre": "Zonas verdes",
+      "avance": 60
+    },
+    {
+      "nombre": "Cámaras",
+      "avance": 55
+    }
+  ]
+}
